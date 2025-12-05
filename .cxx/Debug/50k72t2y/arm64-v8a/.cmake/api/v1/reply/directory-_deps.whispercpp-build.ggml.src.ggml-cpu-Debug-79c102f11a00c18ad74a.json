@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "_deps/whispercpp-build/ggml/src/ggml-cpu",
+		"source" : "C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-src/ggml/src/ggml-cpu"
+	}
+}

@@ -1,0 +1,24 @@
+﻿# Android/Gradle
+.gradle/
+.local/
+.idea/
+**/build/
+*.iml
+
+# APKs / bundles / intermediates
+*.apk
+*.aab
+
+# NDK/CMake local builds
+**/cmake-build-*/
+
+# Assets - do NOT commit large model files
+app/src/main/assets/models/*.gguf
+app/src/main/assets/models/*.bin
+
+# Python backend & models (if present)
+venv/
+models/
+CallContextBackend/models/*.gguf
+__pycache__/
+*.pyc
