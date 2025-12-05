@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CallContext Demo</string>
+    <string name="select_audio">Select Audio</string>
+    <string name="transcribe_summarize">Transcribe &amp; Summarize</string>
+    <string name="no_file_selected">No file selected</string>
+    <string name="selected_file">Selected: %1$s</string>
+    <string name="transcript_label">Transcript</string>
+    <string name="summary_label">Summary</string>
+    <string name="error_prefix">ERROR:</string>
+</resources>

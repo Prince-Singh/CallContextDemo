@@ -1,0 +1,22 @@
+﻿# Android/Gradle
+.gradle/
+.local/
+.idea/
+**/build/
+*.iml
+
+# APKs / bundles / intermediates
+*.apk
+*.aab
+
+# NDK/CMake local builds
+**/cmake-build-*/
+
+
+# Python backend & models (if present)
+venv/
+models/
+CallContextBackend/models/*.gguf
+__pycache__/
+*.pyc
+napp/src/main/assets/models/*.bin

@@ -1,0 +1,6 @@
+C:\app\.cxx\Debug\50k72t2y\arm64-v8a\_deps\whispercpp-src\CMakeLists.txt
+C:\app\.cxx\Debug\50k72t2y\arm64-v8a\_deps\whispercpp-src\ggml\CMakeLists.txt
+C:\app\.cxx\Debug\50k72t2y\arm64-v8a\_deps\whispercpp-src\ggml\src\CMakeLists.txt
+C:\app\.cxx\Debug\50k72t2y\arm64-v8a\_deps\whispercpp-src\ggml\src\ggml-cpu\CMakeLists.txt
+C:\app\.cxx\Debug\50k72t2y\arm64-v8a\_deps\whispercpp-src\src\CMakeLists.txt
+C:\app\src\main\cpp\CMakeLists.txt

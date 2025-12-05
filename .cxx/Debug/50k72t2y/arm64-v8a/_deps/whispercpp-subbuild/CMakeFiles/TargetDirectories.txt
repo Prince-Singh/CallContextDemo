@@ -1,0 +1,3 @@
+C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/CMakeFiles/whispercpp-populate.dir
+C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/CMakeFiles/edit_cache.dir
+C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/CMakeFiles/rebuild_cache.dir

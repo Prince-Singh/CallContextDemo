@@ -1,0 +1,21 @@
+# ninja log v5
+1	367	7865488975090814	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-mkdir	93cbd7a5aedc5cd0
+1	367	7865488975090814	C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-mkdir	93cbd7a5aedc5cd0
+368	28989	7865489261274809	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-download	acecaaecb713252b
+368	28989	7865489261274809	C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-download	acecaaecb713252b
+28989	52472	0	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-update	724b3e250e1b8aa7
+28989	52472	0	C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-update	724b3e250e1b8aa7
+52473	52615	7865489497506378	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-patch	3495184ec3190c3f
+52473	52615	7865489497506378	C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-patch	3495184ec3190c3f
+52615	52764	7865489499069689	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-configure	ea4eb695425d4e41
+52615	52764	7865489499069689	C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-configure	ea4eb695425d4e41
+52765	52933	7865489500662967	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-build	5284a15725d0e21c
+52765	52933	7865489500662967	C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-build	5284a15725d0e21c
+52933	53093	7865489502253042	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-install	8f72be8b4b3074d2
+52933	53093	7865489502253042	C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-install	8f72be8b4b3074d2
+53094	53260	7865489503843896	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-test	3d3b68f4301e4ad2
+53094	53260	7865489503843896	C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-test	3d3b68f4301e4ad2
+53260	53439	7865489505634243	CMakeFiles/whispercpp-populate-complete	7e509dae4baa6e8a
+53260	53439	7865489505634243	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-done	7e509dae4baa6e8a
+53260	53439	7865489505634243	C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/CMakeFiles/whispercpp-populate-complete	7e509dae4baa6e8a
+53260	53439	7865489505634243	C:/app/.cxx/Debug/50k72t2y/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-done	7e509dae4baa6e8a
